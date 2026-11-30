@@ -265,6 +265,10 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
   gap: 60px;
 }
 
+.hero > * {
+  min-width: 0;
+}
+
 .eyebrow {
   text-transform: uppercase;
   font-size: 12px;
@@ -1375,6 +1379,16 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
    MOBILE RESPONSIVENESS OVERRIDES
    ========================================================================== */
 @media (max-width: 768px) {
+  .top {
+    flex-wrap: wrap;
+    row-gap: 12px;
+  }
+  .nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 13px;
+  }
   .hero {
     grid-template-columns: 1fr;
     gap: 36px;
@@ -1383,6 +1397,13 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
   .hero-photo img {
     height: 340px;
     border-radius: 120px 120px 10px 10px;
+  }
+  .hero h1 {
+    font-size: clamp(38px, 11vw, 64px);
+    letter-spacing: -1.5px;
+  }
+  .hero .intro {
+    max-width: 100%;
   }
   .menu-head {
     flex-direction: column;
@@ -1410,6 +1431,13 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 @media (max-width: 480px) {
   .top {
     padding: 14px 4%;
+  }
+  .nav {
+    gap: 8px;
+    font-size: 12px;
+  }
+  .nav a {
+    white-space: nowrap;
   }
   .brand-logo {
     width: 44px;
